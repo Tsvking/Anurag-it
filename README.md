@@ -13,4 +13,4 @@ A collection of daily training exercises, assignments, and web development pract
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Tsvking/Anurag-it.git](https://github.com/Tsvking/Anurag-it.git)
+   git clone [https://github.com/Tsvking/Anurag-it.git]
