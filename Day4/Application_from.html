@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Application Form</title>
+    </head>
+    <body>
+        <h1>Job Application Form</h1>
+    <legend>
+        <form>
+            <label for="for">Position applied for:</label>
+            <input type="text" id="for" name="for" placeholder="Role"><br>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT24biC_n_zokNcI0UptspuVGTZ8NcKeC2l0qQXjSm8Rg&s=10" alt="Avatar" style="width: 500px;"><br><br>
+            <a href="https://www.microsoft.com" target="_blank">Microsoft</a><br><br>
+            <h1>Personal Information</h1>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname" placeholder="Enter your name" ><br><br>
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname" placeholder="Last name"><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Email"><br><br>
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" placeholder="Phone"><br>
+            <h1>Education</h1>
+            <label for="degree">Highest Degree:</label> 
+            <input type="text" id="degree" name="degree" placeholder="Degree"><br><br>
+            <label for="university">University/College:</label>
+            <input type="text" id="university" name="university" placeholder="College"><br><br>
+            <label for="graduation">Year of Graduation:</label> 
+            <input type="text" id="graduation" name="graduation" placeholder="Year"><br>
+            <h1>Work Experience</h1>    
+            <label for="company">Company Name:</label>
+            <input type="text" id="company" name="company" placeholder="Company"><br><br> 
+            <label for="role">Role/Position:</label>
+            <input type="text" id="role" name="role" placeholder="Position"><br><br>
+            <label for="duration">Duration of Employment:</label>
+            <input type="text" id="duration" name="duration" placeholder="Duration"><br>
+            <h1>Skills&Abilities</h1>
+            <label for="skills">List your skills and abilities:</label><br>
+            <textarea id="skills" name="skills" rows="4" cols="50" placeholder="Skills&abilites"></textarea><br>
+            <h1>References</h1>
+            <label for="reference1">Reference Name:</label>
+            <input type="text" id="reference" name="reference" placeholder="Name" ><br>
+            <h1>Additional Information</h1>
+            <label for="gender">Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label><br>
+            <table>
+                <tr>
+                    <td><label for="dob">Date of Birth:</label></td>
+                    <td><input type="date" id="dob" name="dob"></td>
+                </tr>
+            </table>
+            <table>
+                <tr>
+                    <td><label for="address">Address:</label></td>
+                    <td><textarea id="address" name="address" rows="4" cols="50" placeholder="Address"></textarea></td>
+                </tr>   
+            </table>
+            <h1>Applying for Position</h1>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Position</th>
+                        <th>Department</th>
+                        <th>Location</th>
+                    </tr>
+                </thead>
+                <tr>
+                        <td>frontend</td>
+                        <td>development</td>
+                        <td>branch4</td>
+                </tr>
+            </table>
+            <label for="resume">Upload Resume:</label>
+            <input type="file" id="resume"><br>
+            <input type="submit" value="Submit">
+        </form>
+    </legend>
+    </body>
+</html>
