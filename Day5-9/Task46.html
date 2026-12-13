@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Task46</title>
+</head>
+<body>
+
+  <h2>Job Application Form</h2>
+
+  <form>
+
+    <h3>Personal Details</h3>
+    <label for="name">Full Name:</label><br>
+    <input type="text" name="name" ><br><br>
+
+    <label for="email">Email Address:</label><br>
+    <input type="email"  name="email" ><br><br>
+
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel"  name="phone" ><br><br>
+
+    <label for="dob">Date of Birth:</label><br>
+    <input type="date"  name="dob"><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label>
+    <input type="radio" id="other" name="gender" value="other">
+    <label for="other">Other</label><br><br>
+
+    <label for="address">Address:</label><br>
+    <textarea id="address" name="address" rows="3" cols="30"></textarea><br><br>
+
+    <h3>Education</h3>
+    <label for="qualification">Highest Qualification:</label><br>
+    <select id="qualification" name="qualification">
+      <option value="highschool">High School</option>
+      <option value="bachelors">Bachelor's Degree</option>
+      <option value="masters">Master's Degree</option>
+      <option value="phd">PhD</option>
+    </select><br><br>
+
+    <label for="university">University / College Name:</label><br>
+    <input type="text"  name="university"><br><br>
+
+    <label for="gradyear">Year of Graduation:</label><br>
+    <input type="number" name="gradyear" min="1980" max="2030"><br><br>
+
+    <h3>Skills</h3>
+    <input type="checkbox" name="skills" value="HTML">
+    <label for="html">HTML</label><br>
+    <input type="checkbox" name="skills" value="CSS">
+    <label for="css">CSS</label><br>
+    <input type="checkbox" name="skills" value="JavaScript">
+    <label for="js">JavaScript</label><br>
+    <input type="checkbox" name="skills" value="Python">
+    <label for="python">Python</label><br><br>
+
+    <h3>Resume Upload</h3>
+    <label for="resume">Upload Resume:</label><br>
+    <input type="file" name="resume" accept=".pdf,.doc,.docx" required><br><br>
+
+    <h3>Declaration</h3>
+    <input type="checkbox"  name="declaration">
+    <label for="declaration">I hereby declare that the information provided above is true and correct to the best of my knowledge.</label><br><br>
+
+    <input type="submit" value="Submit Application">
+    <input type="reset" value="Reset">
+
+  </form>
+
+</body>
+</html>
