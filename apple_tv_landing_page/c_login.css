@@ -1,0 +1,168 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: white;
+    background-color: #111111;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #050505;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 32px;
+    height: 32px;
+    border-radius: 7px;
+}
+
+nav a {
+    margin-left: 20px;
+    color: #dddddd;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.hero {
+    min-height: 460px;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.1)), url("images%20(1).jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-text {
+    max-width: 480px;
+}
+
+.hero h1 {
+    margin: 10px 0;
+    font-size: 48px;
+    line-height: 1.1;
+}
+
+.hero p {
+    color: #dddddd;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 20px;
+    border-radius: 20px;
+    color: #111111;
+    background-color: white;
+    text-decoration: none;
+}
+
+.shows {
+    padding: 35px 8%;
+}
+
+.show-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.show-card {
+    flex: 1 1 200px;
+}
+
+.show-card img {
+    width: 100%;
+    height: 210px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.show-card h3 {
+    margin-bottom: 5px;
+}
+
+.show-card p {
+    margin-top: 0;
+    color: #bbbbbb;
+}
+
+.collection {
+    margin: 10px 8% 40px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: #202020;
+    border-radius: 10px;
+}
+
+.collection div {
+    flex: 1;
+}
+
+.collection img {
+    width: 55%;
+    border-radius: 8px;
+}
+
+footer {
+    padding: 20px;
+    color: #aaaaaa;
+    background-color: #050505;
+    text-align: center;
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+    header {
+        padding: 16px 5%;
+    }
+
+    nav a {
+        margin-left: 8px;
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 70px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .shows {
+        padding: 30px 7%;
+    }
+
+    .collection {
+        margin: 0 7% 30px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .collection img {
+        width: 100%;
+    }
+}
