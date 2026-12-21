@@ -1,0 +1,8 @@
+name=str(input("Enter student name:"))
+roll=int(input("Enter roll number:"))
+mark=int(input("Marks:"))
+grade=str(input("Grade:"))
+print("Name of the student:",name)
+print("Roll number:",roll)
+print("Marks:",mark)
+print("Grade",grade)

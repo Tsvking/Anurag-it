@@ -1,0 +1,5 @@
+x=int(input("number:"))
+y=float(input("float:"))
+z=str(input("string:"))
+w=bool(input("bool"))
+print(x,y,z,w)
