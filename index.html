@@ -1,33 +1,442 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>
-            hello day 3
-        </title>
-    </head>
-    <body>
-        <h1>
-           HTML 
-        </h1>
-        <h2>
-            HTML
-        </h2>
-        <h3>
-            HTML
-        </h3>
-        <h4>
-            HTML
-        </h4>
-        <h5>
-            HTML
-        </h5>
-        <h6>
-            HTML
-        </h6>
-        <P>
-            hello world
-        </P>
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmrNQEr1BtPseqNiD50__K2MIGPmqUF0jAwKXJ_NTDiw&s" alt="Description of image">
-        <button><a href="https://github.com">Click Me</a></button> 
-    </body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A collection of HTML, CSS, and Python learning exercises.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233157d5'/%3E%3Cpath d='M23 22l-9 10 9 10M41 22l9 10-9 10M36 17l-8 30' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <title>Anurag IT Training Collection</title>
+    <style>
+        :root {
+            --navy: #07111f;
+            --ink: #172033;
+            --muted: #667085;
+            --line: #e7ecf3;
+            --card: #ffffff;
+            --page: #f5f7fb;
+            --blue: #3157d5;
+            --blue-dark: #2444af;
+            --cyan: #dff4ff;
+            --green: #dff8ea;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            color: var(--ink);
+            background: var(--page);
+            font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        .topbar {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            background: var(--navy);
+            color: #ffffff;
+        }
+
+        .nav,
+        .hero,
+        main,
+        footer {
+            width: min(1120px, calc(100% - 40px));
+            margin-inline: auto;
+        }
+
+        .nav {
+            min-height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 800;
+            text-decoration: none;
+        }
+
+        .brand-mark {
+            width: 40px;
+            height: 40px;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-radius: 12px;
+            background: linear-gradient(135deg, #5578ee, #6d42c5);
+            box-shadow: 0 8px 24px rgba(65, 91, 201, 0.25);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 22px;
+        }
+
+        .nav-links a {
+            color: #cbd5e1;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .nav-links a:hover {
+            color: #ffffff;
+        }
+
+        .hero-wrap {
+            background:
+                radial-gradient(circle at 82% 20%, rgba(69, 117, 230, 0.24), transparent 30%),
+                var(--navy);
+        }
+
+        .hero {
+            min-height: 390px;
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            align-items: center;
+            gap: 48px;
+            padding-block: 54px 64px;
+            color: #ffffff;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin: 0 0 18px;
+            color: #9dc7ff;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 24px;
+            height: 2px;
+            background: #79a8ff;
+        }
+
+        .hero h1 {
+            max-width: 720px;
+            margin: 0;
+            font-size: clamp(42px, 6vw, 68px);
+            line-height: 1.02;
+            letter-spacing: -0.045em;
+        }
+
+        .hero-copy {
+            max-width: 620px;
+            margin: 20px 0 28px;
+            color: #b8c5d7;
+            font-size: 18px;
+            line-height: 1.65;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 46px;
+            padding: 0 18px;
+            border: 1px solid transparent;
+            border-radius: 10px;
+            background: #ffffff;
+            color: var(--navy);
+            font-weight: 750;
+            text-decoration: none;
+        }
+
+        .button.secondary {
+            border-color: #3a4a63;
+            background: transparent;
+            color: #ffffff;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .stat {
+            min-height: 130px;
+            padding: 22px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 18px;
+            background: rgba(255, 255, 255, 0.055);
+            backdrop-filter: blur(12px);
+        }
+
+        .stat strong {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 38px;
+            line-height: 1;
+        }
+
+        .stat span {
+            color: #b7c4d7;
+            font-size: 14px;
+        }
+
+        main {
+            padding-block: 54px 72px;
+        }
+
+        .section-heading {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 24px;
+            margin-bottom: 20px;
+        }
+
+        .section-heading h2 {
+            margin: 0;
+            color: var(--navy);
+            font-size: 30px;
+            letter-spacing: -0.03em;
+        }
+
+        .section-heading p {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .card {
+            min-height: 210px;
+            padding: 24px;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            background: var(--card);
+            box-shadow: 0 10px 30px rgba(22, 34, 58, 0.04);
+            transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            border-color: #d3dcf0;
+            box-shadow: 0 16px 36px rgba(22, 34, 58, 0.09);
+        }
+
+        .card-icon {
+            width: 44px;
+            height: 44px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            background: var(--cyan);
+            color: var(--blue-dark);
+            font-size: 18px;
+            font-weight: 900;
+        }
+
+        .card:nth-child(2) .card-icon {
+            background: var(--green);
+            color: #18794e;
+        }
+
+        .card:nth-child(3) .card-icon {
+            background: #eee7ff;
+            color: #6941c6;
+        }
+
+        .card h3 {
+            margin: 0 0 8px;
+            color: var(--navy);
+            font-size: 18px;
+        }
+
+        .card p {
+            min-height: 44px;
+            margin: 0 0 18px;
+            color: var(--muted);
+            font-size: 14px;
+            line-height: 1.55;
+        }
+
+        .card a {
+            color: var(--blue);
+            font-size: 14px;
+            font-weight: 800;
+            text-decoration: none;
+        }
+
+        footer {
+            padding: 28px 0 40px;
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        footer div {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        footer a {
+            color: var(--blue);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        @media (max-width: 760px) {
+            .nav,
+            .hero,
+            main,
+            footer {
+                width: min(100% - 28px, 1120px);
+            }
+
+            .nav {
+                min-height: 64px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .hero {
+                grid-template-columns: 1fr;
+                gap: 32px;
+                padding-block: 44px 48px;
+            }
+
+            .hero-stats {
+                max-width: 420px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-heading {
+                align-items: start;
+                flex-direction: column;
+            }
+
+            footer div {
+                flex-direction: column;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            .card {
+                transition: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="topbar">
+        <nav class="nav" aria-label="Primary navigation">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+                <span>Anurag IT Learning</span>
+            </a>
+            <div class="nav-links">
+                <a href="#collections">Collections</a>
+                <a href="README.md">Documentation</a>
+                <a href="https://github.com/Tsvking/Anurag-it">GitHub</a>
+            </div>
+        </nav>
+    </div>
+
+    <div class="hero-wrap">
+        <header class="hero">
+            <div>
+                <p class="eyebrow">Learning portfolio</p>
+                <h1>Practice, build, repeat.</h1>
+                <p class="hero-copy">
+                    A hands-on collection of web development and Python exercises,
+                    progressing from basic syntax to complete practical assignments.
+                </p>
+                <div class="hero-actions">
+                    <a class="button" href="#collections">Browse exercises</a>
+                    <a class="button secondary" href="https://github.com/Tsvking/Anurag-it">View source</a>
+                </div>
+            </div>
+            <div class="hero-stats" aria-label="Repository statistics">
+                <article class="stat">
+                    <strong>50</strong>
+                    <span>HTML practical tasks</span>
+                </article>
+                <article class="stat">
+                    <strong>85</strong>
+                    <span>Python exercises</span>
+                </article>
+            </div>
+        </header>
+    </div>
+
+    <main id="collections">
+        <div class="section-heading">
+            <h2>Explore the collections</h2>
+            <p>Choose a learning track to open its files.</p>
+        </div>
+        <div class="grid">
+            <article class="card">
+                <div class="card-icon" aria-hidden="true">HTML</div>
+                <h3>HTML &amp; CSS Practice</h3>
+                <p>Forms, tables, navigation, recreated interfaces, and responsive layouts.</p>
+                <a href="Day5-9/Task1.html">Open first assignment &rarr;</a>
+            </article>
+            <article class="card">
+                <div class="card-icon" aria-hidden="true">PY</div>
+                <h3>Python Exercises</h3>
+                <p>Input, conditions, loops, number patterns, algorithms, and mini programs.</p>
+                <a href="Day10-18/01_profile.py">Open first exercise &rarr;</a>
+            </article>
+            <article class="card">
+                <div class="card-icon" aria-hidden="true">UI</div>
+                <h3>Landing Page</h3>
+                <p>A complete responsive streaming-page concept built with HTML and CSS.</p>
+                <a href="apple_tv_landing_page/h_login.html">View project &rarr;</a>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div>
+            <span>Anurag IT Solutions training collection</span>
+            <span>
+                <a href="README.md">Documentation</a>
+                &nbsp;&middot;&nbsp;
+                <a href="https://github.com/Tsvking">@Tsvking</a>
+            </span>
+        </div>
+    </footer>
+</body>
 </html>

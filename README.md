@@ -1,117 +1,107 @@
-# Anurag IT Solutions Training
+# Anurag IT Learning Collection
 
-A hands-on collection of HTML and CSS exercises completed while learning web development through the Anurag IT Solutions training program.
+[![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 
-This repository tracks the learning journey from basic document structure to forms, tables, navigation, responsive layouts, and a complete 50-task HTML practical assignment.
+A practical learning portfolio containing web-development exercises and Python programs created during Anurag IT Solutions training.
 
 ## Highlights
 
-- Basic HTML structure and text elements
-- Forms, inputs, tables, lists, links, and images
-- Navigation between practice pages
-- Semantic HTML sections
-- CSS styling and a responsive login-page layout
-- 50 practical HTML assignments
-- Static pages that run directly in a browser
+- 50 HTML practical assignments
+- 85 Python exercises and mini programs
+- HTML forms, tables, images, and navigation practice
+- CSS layout and responsive design examples
+- A complete Apple TV-style landing page concept
+- Static files that run without dependencies or a build process
+
+## Preview
+
+Open `index.html` from the repository root to browse the collection.
+
+```bash
+python3 -m http.server 8000
+```
+
+Visit `http://localhost:8000` in a browser.
 
 ## Repository Structure
 
-| Path | Description |
+| Path | Contents |
 | --- | --- |
-| `index.html` | A simple introductory HTML page |
-| `Day2/` | Day 2 exercises covering headings, paragraphs, images, links, forms, and tables |
-| `Day3/` | Day 3 examples based on popular websites and web components |
-| `Day4/` | Application and course-related HTML forms |
-| `Day5/` | Day 5 CSS practice |
-| `Day5-9/` | 50 numbered practical HTML tasks and the assignment PDF |
-| `h-c_login_page/` | A responsive login page with separate HTML and CSS |
+| `index.html` | Main training-collection landing page |
+| `Day2/` | Headings, text, images, links, forms, and tables |
+| `Day3/` | Website interface recreations |
+| `Day4/` | Application form exercise |
+| `Day5/` | Early CSS experiment |
+| `Day5-9/` | 50 numbered HTML assignments and the task PDF |
+| `Day10-18/` | 85 Python exercises, from basic input to patterns and algorithms |
+| `apple_tv_landing_page/` | Responsive streaming landing-page concept |
 
-## View the Exercises
+## Learning Tracks
 
-The examples can be opened as ordinary static files. No package manager or build step is required.
+### HTML and CSS
+
+The first part of the repository builds foundational web skills:
+
+- Document structure and semantic elements
+- Text, lists, images, links, and tables
+- Forms and input controls
+- Navigation and page layouts
+- CSS styling and responsive design
+
+Start with `Day2/home.html`, then explore the assignments in `Day5-9/Task1.html` through `Task50.html`.
+
+### Python
+
+The Python section covers:
+
+- Input and output
+- Variables and data types
+- Operators and Boolean logic
+- Conditions and loops
+- String and number operations
+- Common patterns and small algorithms
+
+Run an exercise with Python:
+
+```bash
+python3 Day10-18/01_profile.py
+```
+
+### Project Preview
+
+The landing-page example is available at `apple_tv_landing_page/h_login.html`.
+
+## Getting Started
+
+### Requirements
+
+- A modern browser
+- Python 3 for running the Python exercises and optional local server
+
+### Clone
 
 ```bash
 git clone https://github.com/Tsvking/Anurag-it.git
 cd Anurag-it
 ```
 
-Open `index.html` in a browser, or open any exercise directly:
-
-```bash
-# macOS
-open index.html
-
-# Linux
-xdg-open index.html
-
-# Windows
-start index.html
-```
-
-You can also run a temporary local server:
+Open `index.html` directly, or serve the repository locally:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
-
-## Learning Path
-
-### Day 2
-
-Introduces the fundamentals of HTML through linked practice pages, including headings, text formatting, images, links, forms, and tables.
-
-### Day 3
-
-Contains recreated interface concepts for:
-
-- Amazon
-- Blikint
-- Google
-- ChatGPT
-- Filkart
-- Instamart
-- Rapidoo
-
-### Day 4
-
-Includes an application form covering commonly used HTML form elements and layout concepts.
-
-### Day 5 to 9
-
-The `Day5-9/Task1.html` through `Day5-9/Task50.html` files contain the 50 practical assignments listed in `HTML_Practical_Assignment_50_Tasks.pdf`.
-
-### Login Page
-
-`h-c_login_page/h_login.html` demonstrates a polished login card. Its matching stylesheet is `h-c_login_page/c_login.css`.
-
-## Technologies
-
-- HTML5
-- CSS3
-- Responsive web design concepts
-
-## Suggested Improvements
-
-- Standardize HTML structure and `lang` attributes across pages
-- Replace placeholder and remote demo images with local assets
-- Add JavaScript validation and interactive behavior
-- Connect forms to a real backend or submission service
-- Add consistent responsive styling to all practice pages
-- Improve accessibility with better labels, alt text, landmarks, and keyboard support
-
 ## Contributing
 
-This repository is a personal web-development training collection. Improvements, fixes, and additional examples are welcome.
+Contributions that improve clarity, accessibility, responsiveness, or exercise organization are welcome.
 
 1. Fork the repository.
 2. Create a feature branch.
-3. Make focused changes.
+3. Keep changes focused and consistent.
 4. Open a pull request.
 
 ## Author
 
-**Tsvking**
-
-GitHub: [@Tsvking](https://github.com/Tsvking)
+Created by [Tsvking](https://github.com/Tsvking).
