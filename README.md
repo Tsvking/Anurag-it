@@ -1,107 +1,56 @@
 # Anurag IT Learning Collection
 
-[![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
-[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+![HTML](https://img.shields.io/badge/HTML5-80.5%25-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Python](https://img.shields.io/badge/Python-17.3%25-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-2.2%25-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-A practical learning portfolio containing web-development exercises and Python programs created during Anurag IT Solutions training.
+A practical learning portfolio documenting web-development assignments and Python programming exercises completed during **Anurag IT Solutions** training.
+
+---
 
 ## Highlights
 
-- 50 HTML practical assignments
-- 85 Python exercises and mini programs
-- HTML forms, tables, images, and navigation practice
-- CSS layout and responsive design examples
-- A complete Apple TV-style landing page concept
-- Static files that run without dependencies or a build process
+- **50 HTML practical assignments** covering semantic structure, forms, tables, and navigation
+- **100 Python exercises & mini programs** ranging from basic I/O to patterns and algorithms
+- **CSS layout & styling experiments** including responsive design practice
+- **Apple TV landing page concept** — a complete streaming interface recreation
+- **Zero dependencies** — static HTML/CSS files and standard Python 3 scripts that run out of the box
 
-## Preview
-
-Open `index.html` from the repository root to browse the collection.
-
-```bash
-python3 -m http.server 8000
-```
-
-Visit `http://localhost:8000` in a browser.
+---
 
 ## Repository Structure
 
-| Path | Contents |
-| --- | --- |
+| Path | Description |
+| :--- | :--- |
 | `index.html` | Main training-collection landing page |
-| `Day2/` | Headings, text, images, links, forms, and tables |
+| `Day2/` | Headings, text formatting, images, links, forms, and tables |
 | `Day3/` | Website interface recreations |
 | `Day4/` | Application form exercise |
-| `Day5/` | Early CSS experiment |
-| `Day5-9/` | 50 numbered HTML assignments and the task PDF |
-| `Day10-18/` | 85 Python exercises, from basic input to patterns and algorithms |
-| `apple_tv_landing_page/` | Responsive streaming landing-page concept |
+| `Day5/` | Early CSS styling experiments |
+| `Day5-9/` | 50 numbered HTML assignments (`Task1.html`–`Task50.html`) and task PDF |
+| `Day10-18/` | 100 Python exercises covering fundamentals, loops, strings, and algorithms |
+| `apple_tv_landing_page/` | Responsive streaming landing-page concept (`h_login.html`) |
+
+---
 
 ## Learning Tracks
 
-### HTML and CSS
+### Web Development (HTML & CSS)
+Builds foundational front-end skills step by step:
+- Document structure and semantic HTML
+- Lists, images, hyperlinks, and data tables
+- Forms and interactive input controls
+- Page layouts, navigation bars, and CSS styling
 
-The first part of the repository builds foundational web skills:
+> Start with `Day2/home.html`, progress through `Day5-9/Task1.html`–`Task50.html`, and check out the featured project at `apple_tv_landing_page/h_login.html`.
 
-- Document structure and semantic elements
-- Text, lists, images, links, and tables
-- Forms and input controls
-- Navigation and page layouts
-- CSS styling and responsive design
-
-Start with `Day2/home.html`, then explore the assignments in `Day5-9/Task1.html` through `Task50.html`.
-
-### Python
-
-The Python section covers:
-
-- Input and output
-- Variables and data types
+### Python Programming
+Covers core programming logic and problem solving:
+- Input/output, variables, and data types
 - Operators and Boolean logic
-- Conditions and loops
-- String and number operations
-- Common patterns and small algorithms
+- Conditionals (`if`/`elif`/`else`) and loops
+- String manipulation, number operations, patterns, and small algorithms
 
-Run an exercise with Python:
-
+Run any exercise locally:
 ```bash
 python3 Day10-18/01_profile.py
-```
-
-### Project Preview
-
-The landing-page example is available at `apple_tv_landing_page/h_login.html`.
-
-## Getting Started
-
-### Requirements
-
-- A modern browser
-- Python 3 for running the Python exercises and optional local server
-
-### Clone
-
-```bash
-git clone https://github.com/Tsvking/Anurag-it.git
-cd Anurag-it
-```
-
-Open `index.html` directly, or serve the repository locally:
-
-```bash
-python3 -m http.server 8000
-```
-
-## Contributing
-
-Contributions that improve clarity, accessibility, responsiveness, or exercise organization are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Keep changes focused and consistent.
-4. Open a pull request.
-
-## Author
-
-Created by [Tsvking](https://github.com/Tsvking).
