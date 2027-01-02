@@ -1,0 +1,6 @@
+empty_tuple = ()
+one_element_tuple = (10,)
+print(empty_tuple)
+print(one_element_tuple)
+print(type(empty_tuple))
+print(type(one_element_tuple))
